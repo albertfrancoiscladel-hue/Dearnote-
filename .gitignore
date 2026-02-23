@@ -1,0 +1,6 @@
+*.user
+*.autosave
+*.ts
+*.dll
+*.o
+*.ui
